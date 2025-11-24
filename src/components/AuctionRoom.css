@@ -1,0 +1,294 @@
+.auction-room {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.back-button {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background 0.3s;
+}
+
+.back-button:hover {
+  background: #4b5563;
+}
+
+.auction-room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.auction-room-header h1 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.auction-description {
+  color: #6b7280;
+  margin: 0 0 0.5rem 0;
+}
+
+.refresh-indicator {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+  margin-top: 0.5rem;
+  display: block;
+}
+
+.live-indicator {
+  background: #ef4444;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.auction-room-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.auction-main {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.price-section {
+  margin-bottom: 2rem;
+}
+
+.current-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.price-label {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 0.5rem;
+}
+
+.price-value {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.current-bidder {
+  text-align: center;
+  padding: 1rem;
+  background: #f3f4f6;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.owner-controls {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.start-btn,
+.end-btn {
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.start-btn {
+  background: #10b981;
+  color: white;
+}
+
+.start-btn:hover {
+  background: #059669;
+}
+
+.end-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.end-btn:hover {
+  background: #dc2626;
+}
+
+.bid-section {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e5e7eb;
+}
+
+.bid-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.suggestions-label {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-right: 0.5rem;
+}
+
+.suggestion-btn {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #333;
+}
+
+.suggestion-btn:hover {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.bid-input-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.bid-input-group input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.bid-input-group input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.bid-button {
+  padding: 0.75rem 2rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.bid-button:hover {
+  background: #5568d3;
+}
+
+.bids-section {
+  margin-top: 2rem;
+}
+
+.bids-section h3 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.bids-list {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  padding: 1rem;
+}
+
+.bid-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #f9fafb;
+  border-radius: 5px;
+  border-left: 3px solid #667eea;
+}
+
+.bid-item.my-bid {
+  background: #dbeafe;
+  border-left-color: #3b82f6;
+}
+
+.bid-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.bidder {
+  font-weight: bold;
+  color: #333;
+}
+
+.bid-amount {
+  color: #10b981;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.bid-time {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.no-bids {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
+.error {
+  color: #ef4444;
+}
+

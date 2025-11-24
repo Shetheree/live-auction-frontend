@@ -1,0 +1,204 @@
+.auction-list-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.auction-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.auction-list-header > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.refresh-indicator {
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.auction-list-header h2 {
+  color: #333;
+}
+
+.auction-list-controls {
+  display: flex;
+  gap: 1rem;
+}
+
+.search-and-filter {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 300px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.sort-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sort-controls label {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.sort-select {
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.sort-select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.auction-list-controls button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.auction-list-controls button:hover,
+.auction-list-controls button.active {
+  background: #667eea;
+  color: white;
+}
+
+.create-btn {
+  background: #10b981 !important;
+  border-color: #10b981 !important;
+  color: white !important;
+}
+
+.create-btn:hover {
+  background: #059669 !important;
+}
+
+.auction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.auction-card {
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.auction-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.auction-card.live {
+  border-color: #ef4444;
+  border-width: 3px;
+}
+
+.auction-status {
+  margin-bottom: 1rem;
+}
+
+.live-badge {
+  background: #ef4444;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.status-badge {
+  background: #6b7280;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  display: inline-block;
+}
+
+.auction-card h3 {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.auction-description {
+  color: #6b7280;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.auction-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.price-info,
+.bidder-info,
+.creator-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.label {
+  color: #6b7280;
+}
+
+.price {
+  font-weight: bold;
+  color: #10b981;
+  font-size: 1.1rem;
+}
+
+.loading,
+.no-auctions {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+}
+
