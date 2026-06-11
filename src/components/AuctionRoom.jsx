@@ -2,6 +2,7 @@ import React, { useEffect, useState, useRef } from 'react';
 import { Client } from '@stomp/stompjs';
 import SockJS from 'sockjs-client';
 import { getAuction, getBids, placeBid, startAuction, endAuction } from '../utils/api';
+import { getWsUrl } from '../utils/config';
 import CountdownTimer from './CountdownTimer';
 import './AuctionRoom.css';
 
@@ -73,7 +74,7 @@ function AuctionRoom({ auctionId, currentUser, onBack }) {
   };
 
   const connectWebSocket = () => {
-    const socket = new SockJS('http://localhost:8080/ws');
+    const socket = new SockJS(getWsUrl());
     const client = new Client({
       webSocketFactory: () => socket,
       reconnectDelay: 5000,
